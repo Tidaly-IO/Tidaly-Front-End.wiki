@@ -1,0 +1,1 @@
+Avant de plonger dans le développement du front-end de notre application, il est essentiel de s'assurer que votre environnement de développement est correctement configuré et que vous disposez des outils nécessaires. Cette section met en lumière les éléments essentiels que vous devez avoir en place pour travailler efficacement sur le front-end de notre projet.
