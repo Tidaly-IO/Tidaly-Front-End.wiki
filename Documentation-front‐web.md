@@ -90,6 +90,8 @@ Une fois que vous avez terminé ces étapes, vous serez prêt à contribuer au d
 
 Dans cette section, nous retrouverons la présentation du framework React.
 
+
+![react_logo-512](https://github.com/Tidaly-IO/Tidaly-Front-End/assets/72009583/7b1645fb-aa84-46dc-80f0-d88f8747aa46)
 ***
 
 ### 1. Principes Fondamentaux de React
@@ -131,6 +133,6 @@ React Router contribue à créer des applications à une seule page (SPA) avec u
 
 ***
 
-En maîtrisant les concepts et les techniques de React, vous serez en mesure de contribuer de manière significative au développement du notre front-end 
+Si vous voulez en savoir plus consulter [la documentation officielle](https://facebook.github.io/create-react-app/docs/running-tests)
 
 # Bootstrap
