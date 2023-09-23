@@ -6,19 +6,19 @@ Cette section met en lumière les éléments essentiels que vous devez avoir en 
 
 ***
 
-1. Pour commencer, assurez-vous d'avoir installé Node.js sur votre système.
+1. **Pour commencer, assurez-vous d'avoir installé Node.js sur votre système.**
 
 Node.js est un environnement d'exécution JavaScript qui nous permet de construire notre application front-end. Vous pouvez vérifier la présence de Node.js en ouvrant votre terminal et en tapant node -v.
 
 Si Node.js n'est pas installé, vous pouvez le télécharger depuis le site officiel de Node.js (https://nodejs.org/).
 
 
-2. Notre projet front-end repose sur plusieurs dépendances externes pour son bon fonctionnement.
+2. **Notre projet front-end repose sur plusieurs dépendances externes pour son bon fonctionnement.**
 
 Parmi les principales, nous utilisons React pour la création d'interfaces utilisateur interactives, Bootstrap un framework CSS pour la création d'interfaces utilisateur réactives et esthétiques, Axios pour les requêtes HTTP, et bien d'autres. Vous pouvez consulter la liste complète des dépendances et leurs versions dans le fichier package.json à la racine de notre projet.
 
 
-3. Outils de développement recommandés. 
+3. **Outils de développement recommandés.** 
 
 Bien que le choix de l'éditeur de code soit personnel, nous recommandons l'utilisation de Visual Studio Code (VS Code) pour le développement sur notre projet. VS Code offre de nombreuses extensions et fonctionnalités qui simplifient le développement front-end. Vous pouvez télécharger VS Code gratuitement depuis le site officiel (https://code.visualstudio.com/).
 
