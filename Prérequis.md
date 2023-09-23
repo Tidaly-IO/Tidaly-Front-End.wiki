@@ -12,3 +12,8 @@ Node.js est un environnement d'exécution JavaScript qui nous permet de construi
 
 Si Node.js n'est pas installé, vous pouvez le télécharger depuis le site officiel de Node.js (https://nodejs.org/).
 
+
+2. Notre projet front-end repose sur plusieurs dépendances externes pour son bon fonctionnement.
+
+Parmi les principales, nous utilisons React pour la création d'interfaces utilisateur interactives, Bootstrap un framework CSS pour la création d'interfaces utilisateur réactives et esthétiques, Axios pour les requêtes HTTP, et bien d'autres. Vous pouvez consulter la liste complète des dépendances et leurs versions dans le fichier package.json à la racine de notre référentiel.
+
