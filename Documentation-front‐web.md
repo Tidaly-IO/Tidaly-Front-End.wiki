@@ -88,7 +88,7 @@ Une fois que vous avez terminé ces étapes, vous serez prêt à contribuer au d
 
 # React
 
-Dans cette section, nous explorons en détail l'utilisation de React, la bibliothèque JavaScript de premier plan pour la création d'interfaces utilisateur réactives. Comprendre React est essentiel pour contribuer efficacement au développement du front-end de notre application.
+Dans cette section, nous retrouverons la présentation du framework React.
 
 ***
 
@@ -103,6 +103,30 @@ React repose sur un ensemble de principes clés qui en font une bibliothèque po
 **État (State) :** Chaque composant React peut avoir un état interne. L'état est mutable (modifiable) et permet aux composants de gérer et de réagir aux changements. Lorsque l'état d'un composant change, il se réexécute, mettant ainsi à jour l'interface utilisateur en conséquence.
 
 **Cycle de Vie des Composants :** Les composants React passent par un cycle de vie spécifique, du montage (lorsqu'ils sont créés) à la mise à jour (lorsque les props ou l'état changent) et enfin au démontage (lorsqu'ils sont supprimés). Comprendre ce cycle de vie est crucial pour gérer efficacement les interactions utilisateur et les ressources.
+
+### 2. Création de Composants
+
+Pour créer un composant React, vous pouvez choisir entre des composants fonctionnels et des composants de classe. Les composants fonctionnels sont simples et utilisent des fonctions pour définir leur rendu, tandis que les composants de classe offrent des fonctionnalités avancées, telles que la gestion de l'état.
+
+Composants Fonctionnels : Les composants fonctionnels sont des fonctions JavaScript pures qui acceptent des props en entrée et renvoient une représentation de l'interface utilisateur. Ils sont privilégiés pour leur simplicité et leur lisibilité.
+
+Composants de Classe : Les composants de classe étendent la classe React.Component. Ils permettent de gérer l'état interne du composant, d'accéder aux méthodes du cycle de vie et de créer des composants plus complexes.
+
+### 3. Gestion des Événements
+
+React facilite la gestion des événements utilisateur, tels que les clics de souris, les saisies au clavier et les soumissions de formulaires.
+
+Vous pouvez ajouter des gestionnaires d'événements directement dans vos composants en utilisant des attributs d'événements, tels que onClick, onChange, et onSubmit.
+
+Les gestionnaires d'événements sont des fonctions qui définissent le comportement en réponse à un événement spécifique.
+
+### 4. Routage avec React Router
+
+Pour gérer la navigation entre les vues ou les pages d'une application React, vous pouvez utiliser React Router. 
+
+Cette bibliothèque vous permet de configurer des routes pour chaque vue, de lier des composants aux URL et de naviguer entre les vues de manière dynamique. 
+
+React Router contribue à créer des applications à une seule page (SPA) avec une expérience utilisateur fluide.
 
 
 ***
