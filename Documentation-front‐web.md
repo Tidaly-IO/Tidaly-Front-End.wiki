@@ -102,7 +102,7 @@ React repose sur un ensemble de principes clés qui en font une bibliothèque po
 
 **État (State) :** Chaque composant React peut avoir un état interne. L'état est mutable (modifiable) et permet aux composants de gérer et de réagir aux changements. Lorsque l'état d'un composant change, il se réexécute, mettant ainsi à jour l'interface utilisateur en conséquence.
 
-**Cycle de Vie des Composants : ** Les composants React passent par un cycle de vie spécifique, du montage (lorsqu'ils sont créés) à la mise à jour (lorsque les props ou l'état changent) et enfin au démontage (lorsqu'ils sont supprimés). Comprendre ce cycle de vie est crucial pour gérer efficacement les interactions utilisateur et les ressources.
+**Cycle de Vie des Composants :** Les composants React passent par un cycle de vie spécifique, du montage (lorsqu'ils sont créés) à la mise à jour (lorsque les props ou l'état changent) et enfin au démontage (lorsqu'ils sont supprimés). Comprendre ce cycle de vie est crucial pour gérer efficacement les interactions utilisateur et les ressources.
 
 
 ***
