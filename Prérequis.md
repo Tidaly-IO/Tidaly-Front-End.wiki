@@ -6,9 +6,9 @@ Cette section met en lumière les éléments essentiels que vous devez avoir en 
 
 ***
 
+Pour commencer, assurez-vous d'avoir installé Node.js sur votre système.
 
+Node.js est un environnement d'exécution JavaScript qui nous permet de construire notre application front-end. Vous pouvez vérifier la présence de Node.js en ouvrant votre terminal et en tapant node -v.
 
-1. Pour commencer, assurez-vous d'avoir installé Node.js sur votre système.
-
-Node.js est un environnement d'exécution JavaScript qui nous permet de construire notre application front-end. Vous pouvez vérifier la présence de Node.js en ouvrant votre terminal et en tapant node -v. Si Node.js n'est pas installé, vous pouvez le télécharger depuis le site officiel de Node.js (https://nodejs.org/).
+Si Node.js n'est pas installé, vous pouvez le télécharger depuis le site officiel de Node.js (https://nodejs.org/).
 
