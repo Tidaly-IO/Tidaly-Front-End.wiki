@@ -44,17 +44,20 @@ Pour commencer à travailler sur le front-end de notre projet, suivez ces étape
 
 ***
 
-**1. Clonage du projet, pour obtenir une copie du code front-end, ouvrez votre terminal et exécutez la commande suivante :
+**1. Clonage du projet, pour obtenir une copie du code front-end, ouvrez votre terminal et exécutez la commande suivante :**
 
 `git clone git@github.com:Tidaly-IO/Tidaly-Front-End.git`
 
 
-**2. Installation des dépendances : 
+**2. Installation des dépendances :**
 
 Naviguez vers le répertoire du projet nouvellement cloné et installez toutes les dépendances en utilisant npm (Node Package Manager) :
 
-`cd nom-du-repertoire`
-`npm install`
+Pour naviguer vers le répertoire veuillez saisir cette commande dans votre terminal à l'endroit ou vous avez cloné le projet :
+`cd nom-du-repertoire`.
+
+Une fois dans le répertoire saisissez cette commande pour installer les dépendances :
+`npm install`.
 
 ***
 
