@@ -70,11 +70,11 @@ Une fois dans le répertoire saisissez cette commande pour installer les dépend
 
 * La page se rechargera lorsque vous apporterez des modifications. Vous pouvez également voir des erreurs dans la console.
 
-2. **Pour lancer les tests exécuter la commande suivante :** `nom test`
+2. **Pour lancer les tests exécuter la commande suivante :** `npm test`
 
 * Si vous voulez en savoir plus à ce sujet aller voir la section  [lancer des tests](https://facebook.github.io/create-react-app/docs/running-tests)
 
-3. **Pour deployer l'application exécuter la commande suivante :** `nom run build`
+3. **Pour deployer l'application exécuter la commande suivante :** `npm run build`
 
 * Cette commande compile l'application pour la production dans le dossier de build.
 
