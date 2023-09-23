@@ -86,6 +86,27 @@ Une fois dans le répertoire saisissez cette commande pour installer les dépend
 
 Une fois que vous avez terminé ces étapes, vous serez prêt à contribuer au développement du front-end de notre projet. 
 
+# React
+
+Dans cette section, nous explorons en détail l'utilisation de React, la bibliothèque JavaScript de premier plan pour la création d'interfaces utilisateur réactives. Comprendre React est essentiel pour contribuer efficacement au développement du front-end de notre application.
+
+***
+
+### 1. Principes Fondamentaux de React
+
+React repose sur un ensemble de principes clés qui en font une bibliothèque populaire pour la construction d'interfaces utilisateur. Les principaux concepts comprennent :
+
+**Composants :** Les composants sont les éléments de base de React. Ils encapsulent à la fois la structure et la logique de l'interface utilisateur. Les composants peuvent être réutilisés à travers l'application pour favoriser la modularité et la maintenabilité du code.
+
+**Propriétés (Props) :** Les composants React peuvent recevoir des données appelées "props". Ces propriétés sont immuables (non modifiables) et permettent de transmettre des données d'un composant parent à un composant enfant. Cela favorise la composition des composants et la réutilisation du code.
+
+**État (State) :** Chaque composant React peut avoir un état interne. L'état est mutable (modifiable) et permet aux composants de gérer et de réagir aux changements. Lorsque l'état d'un composant change, il se réexécute, mettant ainsi à jour l'interface utilisateur en conséquence.
+
+**Cycle de Vie des Composants : ** Les composants React passent par un cycle de vie spécifique, du montage (lorsqu'ils sont créés) à la mise à jour (lorsque les props ou l'état changent) et enfin au démontage (lorsqu'ils sont supprimés). Comprendre ce cycle de vie est crucial pour gérer efficacement les interactions utilisateur et les ressources.
 
 
+***
 
+En maîtrisant les concepts et les techniques de React, vous serez en mesure de contribuer de manière significative au développement du notre front-end 
+
+# Bootstrap
