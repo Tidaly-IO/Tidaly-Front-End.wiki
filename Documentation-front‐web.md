@@ -84,4 +84,8 @@ Une fois dans le répertoire saisissez cette commande pour installer les dépend
 
 ***
 
+Une fois que vous avez terminé ces étapes, vous serez prêt à contribuer au développement du front-end de notre projet. 
+
+
+
 
