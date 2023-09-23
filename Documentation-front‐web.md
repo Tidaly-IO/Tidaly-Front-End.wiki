@@ -133,6 +133,6 @@ React Router contribue à créer des applications à une seule page (SPA) avec u
 
 ***
 
-Si vous voulez en savoir plus consulter [la documentation officielle](https://facebook.github.io/create-react-app/docs/running-tests)
+Si vous voulez en savoir plus consulter [la documentation officielle](https://legacy.reactjs.org/docs/getting-started.html)
 
 # Bootstrap
