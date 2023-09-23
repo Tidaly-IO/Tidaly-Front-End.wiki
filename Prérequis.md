@@ -22,3 +22,9 @@ Parmi les principales, nous utilisons React pour la création d'interfaces utili
 
 Bien que le choix de l'éditeur de code soit personnel, nous recommandons l'utilisation de Visual Studio Code (VS Code) pour le développement sur notre projet. VS Code offre de nombreuses extensions et fonctionnalités qui simplifient le développement front-end. Vous pouvez télécharger VS Code gratuitement depuis le site officiel (https://code.visualstudio.com/).
 
+
+
+Une fois avoir ces prérequis, vous serez prêt à passer à la configuration de l'environnement de développement et à la mise en place de notre front-end.
+
+Pour des instructions détaillées, veuillez vous référer à la section "Installation et Configuration" de cette documentation.
+
