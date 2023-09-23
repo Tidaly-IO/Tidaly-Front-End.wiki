@@ -136,3 +136,8 @@ React Router contribue à créer des applications à une seule page (SPA) avec u
 Si vous voulez en savoir plus consulter [la documentation officielle](https://legacy.reactjs.org/docs/getting-started.html)
 
 # Bootstrap
+
+Dans cette section, nous retrouverons la présentation du framework Bootstrap.
+
+![Bootstrap_logo svg](https://github.com/Tidaly-IO/Tidaly-Front-End/assets/72009583/8f813ce3-2959-4e8f-a631-2bcf27de9801)
+
