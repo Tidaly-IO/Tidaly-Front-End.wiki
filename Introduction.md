@@ -1,4 +1,4 @@
-Bienvenue dans la documentation du front-end de notre projet.
+Bienvenue dans la documentation du front-end de notre projet Tidaly !
 
 Cette ressource a pour objectif de vous guider dans le développement, la compréhension et la maintenance de la partie front-end de notre application.
 
