@@ -80,7 +80,7 @@ Une fois dans le répertoire saisissez cette commande pour installer les dépend
 
 * Il regroupe correctement React en mode production et optimise le build pour des performances optimales.
 
-* Consultez la section sur le déploiement pour plus d'informations.
+* Consultez la section sur le [déploiement](https://facebook.github.io/create-react-app/docs/deployment) pour plus d'informations.
 
 ***
 
