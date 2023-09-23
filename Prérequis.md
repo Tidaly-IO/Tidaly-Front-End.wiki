@@ -5,7 +5,8 @@ Avant de plonger dans le développement du front-end de notre application, il es
 Cette section met en lumière les éléments essentiels que vous devez avoir en place pour travailler efficacement sur le front-end de notre projet.
 
 ***
-# 1. Pour commencer, assurez-vous d'avoir installé Node.js sur votre système.
+
+1. Pour commencer, assurez-vous d'avoir installé Node.js sur votre système.
 
 Node.js est un environnement d'exécution JavaScript qui nous permet de construire notre application front-end. Vous pouvez vérifier la présence de Node.js en ouvrant votre terminal et en tapant node -v.
 
