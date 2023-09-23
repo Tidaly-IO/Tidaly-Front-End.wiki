@@ -6,6 +6,8 @@ Cette section met en lumière les éléments essentiels que vous devez avoir en 
 
 ***
 
+***
+
 **1. Pour commencer, assurez-vous d'avoir installé Node.js sur votre système.**
 
 Node.js est un environnement d'exécution JavaScript qui nous permet de construire notre application front-end. Vous pouvez vérifier la présence de Node.js en ouvrant votre terminal et en tapant node -v.
@@ -22,7 +24,7 @@ Parmi les principales, nous utilisons React pour la création d'interfaces utili
 
 Bien que le choix de l'éditeur de code soit personnel, nous recommandons l'utilisation de Visual Studio Code (VS Code) pour le développement sur notre projet. VS Code offre de nombreuses extensions et fonctionnalités qui simplifient le développement front-end. Vous pouvez télécharger VS Code gratuitement depuis le site officiel (https://code.visualstudio.com/).
 
-
+***
 
 Une fois avoir ces prérequis, vous serez prêt à passer à la configuration de l'environnement de développement et à la mise en place de notre front-end.
 
