@@ -40,3 +40,22 @@ Pour des instructions détaillées, veuillez vous référer à la section "Insta
 
 # Installation et Configuration
 
+Pour commencer à travailler sur le front-end de notre projet, suivez ces étapes pour l'installation et la configuration de l'environnement de développement.
+
+***
+
+**1. Clonage du projet, pour obtenir une copie du code front-end, ouvrez votre terminal et exécutez la commande suivante :
+
+`git clone git@github.com:Tidaly-IO/Tidaly-Front-End.git`
+
+
+**2. Installation des dépendances : 
+
+Naviguez vers le répertoire du projet nouvellement cloné et installez toutes les dépendances en utilisant npm (Node Package Manager) :
+
+`cd nom-du-repertoire`
+`npm install`
+
+***
+
+
