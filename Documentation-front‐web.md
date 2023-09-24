@@ -144,9 +144,7 @@ Dans cette section, nous retrouverons la présentation du framework Bootstrap.
 
 ***
 
-### 1. Bootstrap
-
-### 2. Principaux atouts
+### 1. Principaux atouts
 
 Bootstrap repose sur plusieurs principes clés qui en font un choix attractif pour la conception de l'interface utilisateur :
 
@@ -159,7 +157,7 @@ Bootstrap repose sur plusieurs principes clés qui en font un choix attractif po
 **Réactivité :** Bootstrap facilite la création d'interfaces réactives qui s'adaptent à différents appareils. Les classes d'utilitaire permettent de masquer, d'afficher ou de modifier le comportement des éléments en fonction de la taille de l'écran.
 
 
-### 3. Composants et Utilisation
+### 2. Composants et Utilisation
 
 Bootstrap propose une large gamme de composants que vous pouvez utiliser pour construire votre interface utilisateur. Parmi les composants les plus couramment utilisés, on trouve :
 
@@ -181,4 +179,11 @@ Bootstrap propose une large gamme de composants que vous pouvez utiliser pour co
 
 **Composants JavaScript :** Bootstrap inclut également des composants JavaScript interactifs tels que les carrousels, les onglets, et les collapse.
 
+### 3. Personnalisation de Bootstrap
+
+Bien que Bootstrap offre un style par défaut attrayant, vous pouvez le personnaliser : 
+
+**Surcharger les Variables :** Bootstrap utilise un système de variables CSS que vous pouvez surcharger pour modifier les couleurs, les polices et d'autres propriétés.
+
+**Personnaliser les Classes :** Vous pouvez ajouter vos propres classes CSS pour personnaliser davantage les composants Bootstrap.
 ***
