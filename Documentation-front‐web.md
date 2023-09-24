@@ -141,3 +141,44 @@ Dans cette section, nous retrouverons la présentation du framework Bootstrap.
 
 ![Bootstrap_logo svg](https://github.com/Tidaly-IO/Tidaly-Front-End/assets/72009583/8f813ce3-2959-4e8f-a631-2bcf27de9801)
 
+
+***
+
+### 1. Bootstrap
+
+### 2. Principaux atouts
+
+Bootstrap repose sur plusieurs principes clés qui en font un choix attractif pour la conception de l'interface utilisateur :
+
+**Grille (Grid System) :** Le système de grille de Bootstrap permet de créer rapidement des mises en page réactives et adaptées aux appareils de toutes tailles. Il utilise une structure de colonnes et de rangées qui s'adapte automatiquement aux écrans larges, aux tablettes et aux téléphones mobiles.
+
+**Composants Préconçus :** Bootstrap offre une vaste bibliothèque de composants prêts à l'emploi, tels que des boutons, des formulaires, des alertes, des modales, des onglets, des barres de navigation, et bien d'autres.
+
+**Styles Personnalisables :** Bien que Bootstrap propose un style par défaut attrayant, il est entièrement personnalisable. Vous pouvez personnaliser les couleurs, les polices, les marges et d'autres aspects pour correspondre à la charte graphique de votre projet.
+
+**Réactivité :** Bootstrap facilite la création d'interfaces réactives qui s'adaptent à différents appareils. Les classes d'utilitaire permettent de masquer, d'afficher ou de modifier le comportement des éléments en fonction de la taille de l'écran.
+
+
+### 3. Composants et Utilisation
+
+Bootstrap propose une large gamme de composants que vous pouvez utiliser pour construire votre interface utilisateur. Parmi les composants les plus couramment utilisés, on trouve :
+
+**Boutons :** Créez des boutons stylisés pour les appels à l'action, les liens, et bien plus encore.
+
+**Formulaires :** Utilisez des classes Bootstrap pour styliser les formulaires, les champs de saisie, les cases à cocher et les boutons radio.
+
+**Barres de Navigation :** Créez des menus de navigation élégants avec des options de défilement, de déroulement et de menu déroulant.
+
+**Alertes et Modales :** Affichez des alertes pour informer l'utilisateur et utilisez des modales pour interagir avec les données.
+
+**Icônes :** Bootstrap inclut une bibliothèque d'icônes que vous pouvez utiliser pour enrichir votre interface utilisateur.
+
+**Tables :** Créez des tableaux attrayants et interactifs avec des fonctionnalités de tri et de pagination.
+
+**Composants de Mise en Page :** Utilisez des composants de mise en page comme les jumbotron, les carrousels et les accordéons pour organiser votre contenu.
+
+**Styles de Typographie :** Bootstrap offre une typographie propre et lisible, avec des classes pour les titres, les paragraphes, les listes, et plus encore.
+
+**Composants JavaScript :** Bootstrap inclut également des composants JavaScript interactifs tels que les carrousels, les onglets, et les collapse.
+
+***
