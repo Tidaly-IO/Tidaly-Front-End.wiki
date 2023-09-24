@@ -186,4 +186,7 @@ Bien que Bootstrap offre un style par défaut attrayant, vous pouvez le personna
 **Surcharger les Variables :** Bootstrap utilise un système de variables CSS que vous pouvez surcharger pour modifier les couleurs, les polices et d'autres propriétés.
 
 **Personnaliser les Classes :** Vous pouvez ajouter vos propres classes CSS pour personnaliser davantage les composants Bootstrap.
+
 ***
+
+Si vous voulez en savoir plus consulter [la documentation officielle](https://getbootstrap.com/docs/5.3/getting-started/introduction/)
