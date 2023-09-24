@@ -190,3 +190,9 @@ Bien que Bootstrap offre un style par défaut attrayant, vous pouvez le personna
 ***
 
 Si vous voulez en savoir plus consulter [la documentation officielle](https://getbootstrap.com/docs/5.3/getting-started/introduction/)
+
+
+# Typescript
+
+![Typescript_logo_2020 svg](https://github.com/Tidaly-IO/Tidaly-Front-End/assets/72009583/5d95da8c-aa98-441c-8437-ddf0730a794a)
+
