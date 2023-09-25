@@ -316,7 +316,16 @@ La structure du projet est faite pour améliorer l'organisation, la lisibilité 
 
 - **`tsconfig`**:  Le fichier de configuration de TypeScript pour spécifier les règles de compilation.
 
+***
 
 Cette structure permet de séparer clairement les différentes parties de l'application facilitant ainsi la gestion du code.
+
+
+# Comment ajouter une nouvelle page 
+
+
+
+***
+
 
 ***
