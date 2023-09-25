@@ -194,5 +194,49 @@ Si vous voulez en savoir plus consulter [la documentation officielle](https://ge
 
 # Typescript
 
+Dans cette section, nous retrouverons la présentation de Typescript.
+
 ![Typescript_logo_2020 svg](https://github.com/Tidaly-IO/Tidaly-Front-End/assets/72009583/5d95da8c-aa98-441c-8437-ddf0730a794a)
+
+
+
+***
+
+### 1. Typescript
+
+
+TypeScript est un langage de programmation open source développé par Microsoft. Il s'agit d'une extension de JavaScript qui ajoute des fonctionnalités de typage statique, ce qui en fait un choix populaire pour le développement d'applications front-end et back-end. TypeScript offre de nombreux avantages, notamment une meilleure vérification des erreurs, une meilleure maintenabilité du code.
+
+### 2. Principaux Atouts de TypeScript
+
+
+**Typage Statique :** L'une des principales caractéristiques de TypeScript est le typage statique. Cela signifie que vous pouvez déclarer le type des variables, des fonctions et des objets à l'avance. Le système de typage permet de détecter les erreurs potentielles dès la phase de développement.
+
+
+**Maintenabilité Améliorée :** Grâce au typage statique, la maintenance du code est facilitée. Vous pouvez comprendre plus facilement la structure du code, détecter les erreurs plus tôt et refactorer plus efficacement.
+
+
+**Documentation Générée :** TypeScript génère automatiquement de la documentation à partir des commentaires de type JSDoc dans le code source. Cela permet de créer une documentation claire et à jour pour votre projet.
+
+**Compatibilité JavaScript :** TypeScript est une surcouche de JavaScript, ce qui signifie que tout code JavaScript valide est également du code TypeScript valide. Vous pouvez migrer progressivement vers TypeScript ou incorporer du code JavaScript existant dans un projet TypeScript.
+
+
+### Caractéristiques Clés de TypeScript
+
+
+**Déclaration de Types :** Vous pouvez déclarer des types pour les variables, les paramètres de fonction, les propriétés d'objet, etc., en utilisant la syntaxe : `type`.
+
+**Interfaces :** Les interfaces vous permettent de définir des contrats pour la structure des objets, favorisant ainsi la cohérence dans le code.
+
+**Classes :** TypeScript prend en charge les classes, l'héritage, les méthodes et les propriétés, ce qui facilite l'écriture de code orienté objet.
+
+**Modules et Espaces de Noms :** Vous pouvez organiser votre code en modules et en espaces de noms pour éviter les collisions de noms et améliorer la modularité.
+
+**Génériques :** Les génériques vous permettent de créer des composants réutilisables et flexibles qui fonctionnent avec différents types de données.
+
+**Énumérations :** TypeScript prend en charge les énumérations pour définir un ensemble de valeurs nommées.
+
+***
+
+Si vous voulez en savoir plus consulter [la documentation officielle](https://www.typescriptlang.org/docs/)
 
