@@ -238,3 +238,85 @@ TypeScript est un langage de programmation open source développé par Microsoft
 
 Si vous voulez en savoir plus consulter [la documentation officielle](https://www.typescriptlang.org/docs/)
 
+
+# Structure du projet
+
+La structure du projet est faite pour améliorer l'organisation, la lisibilité et la maintenabilité du code du front-end de notre application. Voici un aperçu de la structure du projet :
+
+<img width="245" alt="Capture d’écran 2023-09-25 à 15 48 13" src="https://github.com/Tidaly-IO/Tidaly-Front-End/assets/72009583/d358313b-d7f1-4665-96b9-991f55200073">
+
+***
+
+
+### La structure du projet 
+
+
+
+- **`public/`**: Ce répertoire contient les fichiers statiques de l'application tels que le fichier HTML principal.
+
+- **`src/`**: C'est le cœur de l'application où se trouve le code source.
+
+
+
+
+  - **`assets`**: Ce répertoire contient les ressources telles que des images, des logos, des bannières ect.
+
+     - **`images/`**: Stockez ici toutes les images utilisées dans l'application.
+
+     - **`Tidaly/`**: Si vous avez des ressources spécifiques à Tidaly, telles que le logo de l'entreprise, elles peuvent être stockées ici.
+
+
+
+  - **`pages/`**: Les composants de cette section sont dédiés aux différentes pages de l'application, comme la page d'accueil, la page de      profil, etc.
+
+    - **`AccountSetup`**: Composants et styles spécifiques à la page de configuration du compte.
+         - component
+         - css
+         - AccountSetup.tsx
+    - **`component`**: Composants partager à l'entièreté des pages.
+         - sideBar
+         - config
+    - **`homePage`**: Composants et styles spécifiques à la page d'acceuil.
+         - component
+         - css
+         - homePage.tsx
+    - **`login`** Composants et styles spécifiques à la page de connexion.
+         - component
+         - css
+         - login.tsx
+    - **`register`** Composants et styles spécifiques à la page d'inscription.
+         - component
+         - css
+         - register.tsx
+    - **`sensorDetails`** Composants et styles spécifiques à la page des details des capteurs.
+         - component
+         - css
+         - sensorDetails.tsx
+    - **`statistics`** Composants et styles spécifiques à la page de statistiques.
+         - component
+         - css
+         - statistics.tsx
+    - **`userProfil`** Composants et styles spécifiques à la page de profil.
+         - component
+         - css
+         - userProfil.tsx
+    - **`water-meterSetup`** Composants et styles spécifiques à la page de configuration du compteur d'eau.
+         - component
+         - css
+         - water-meterSetup.tsx
+
+  - **`App.css`**: Les styles globaux de l'application.
+
+  - **`App.tsx`**: Le composant racine de l'application où sont définies les routes.
+
+  - **`index.tsx`**: Le point d'entrée de l'application.
+
+
+- **`package.json`**: Le fichier de configuration de Node.js qui liste toutes les dépendances et les scripts de l'application.
+
+- **`tsconfig`**:  Le fichier de configuration de TypeScript pour spécifier les règles de compilation.
+
+
+Cette structure permet de séparer clairement les différentes parties de l'application facilitant ainsi la gestion du code.
+
+***
