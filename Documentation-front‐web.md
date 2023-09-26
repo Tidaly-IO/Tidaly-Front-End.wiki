@@ -323,9 +323,34 @@ Cette structure permet de séparer clairement les différentes parties de l'appl
 
 # Comment ajouter une nouvelle page 
 
-
+Dans cette section nous verrons comment ajouter une nouvelle page au projet front-end. 
 
 ***
+
+### 1. Créer un nouveau composant
+
+
+La première étape consiste à créer un nouveau composant React pour votre page. Vous pouvez le faire en créant un dossier dans le répertoire `src/pages`. Par exemple, si vous créez une page de tableau de bord vous pourriez nommer le dossier `Dashboard`. 
+
+À l'intérieur de ce dossier vous pourrez créer un dossier `component` ou vous mettrez les composants spécifique à la page ainsi qu'un dossier `css` ou vous stockerez les styles spécifique à la page puis votre fichier `dashboard.tsx` par exemple.
+
+
+Voici un exemple avec la page de register : 
+
+<img width="262" alt="Capture d’écran 2023-09-26 à 10 19 48" src="https://github.com/Tidaly-IO/Tidaly-Front-End/assets/72009583/8e8597f0-0690-4dc5-b5ac-1f6e93bf47d3">
+
+
+Nous avons le fichier `Register.tsx`, le dossier `components` avec dedans le composant qui gère la requête spécifique à la page et le dossier `css`avec le fichier `Register.css` à l'intérieur.  
+
+
+
+
+### 2. Configurer la Route
+
+Si votre nouvelle page doit être accessible via une URL vous devez configurer la route correspondante. Pour cela vous utiliserez React Router, une bibliothèque de routage pour React. Configurez votre route dans le composant `App.tsx` pour correspondre à l'URL souhaitée et afficher votre nouveau composant.
+
+
+<img width="605" alt="Capture d’écran 2023-09-26 à 10 11 48" src="https://github.com/Tidaly-IO/Tidaly-Front-End/assets/72009583/d135922e-6ddc-43f9-b887-07242a2a54b0">
 
 
 ***
