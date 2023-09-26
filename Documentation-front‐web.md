@@ -340,7 +340,7 @@ Voici un exemple avec la page de register :
 <img width="262" alt="Capture d’écran 2023-09-26 à 10 19 48" src="https://github.com/Tidaly-IO/Tidaly-Front-End/assets/72009583/8e8597f0-0690-4dc5-b5ac-1f6e93bf47d3">
 
 
-Nous avons le fichier `Register.tsx`, le dossier `components` avec dedans le composant qui gère la requête spécifique à la page et le dossier `css`avec le fichier `Register.css` à l'intérieur.  
+Nous avons le fichier `Register.tsx`, le dossier `components` avec dedans le composant qui gère la requête spécifique à la page et le dossier `css` avec le fichier `Register.css` à l'intérieur.  
 
 
 
